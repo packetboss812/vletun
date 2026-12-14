@@ -1,4 +1,4 @@
-# vRouting
+# vRouting для macOS <img src="assets/vrouting-logo.png" alt="" width="36" height="36">
 
 [![GitHub Stars](https://img.shields.io/github/stars/packetboss812/vletun?style=social)](https://github.com/packetboss812/vletun/stargazers)
 

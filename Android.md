@@ -1,4 +1,4 @@
-# vRouting для Android
+# vRouting для Android <img src="assets/vrouting-logo.png" alt="" width="36" height="36">
 
 **Простой и понятный VLESS-клиент для Android.** Подключается к твоему VPS с Xray или к платной VPN-подписке с поддержкой VLESS. Выбери приложения для туннеля: на графе сразу видно, что пойдёт через VPN.
 
