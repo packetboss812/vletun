@@ -12,6 +12,11 @@
 
 ## Как это выглядит
 
-Скриншоты графа и главного экрана добавлю после проверки сборки на эмуляторе.
+<p align="center">
+  <img src="assets/android-routing.jpg" width="340" alt="Граф Android: бирюзовые линии через VPN, жёлтый пунктир напрямую">
+  <img src="assets/android-servers.jpg" width="340" alt="Экран серверов Android: VPN OK, задержка и график трафика">
+</p>
 
-[Что нового](CHANGELOG.md) · [vRouting для macOS](README.md)
+Слева — правила приложений, справа — активный сервер и трафик. Это скриншоты тестовой сборки.
+
+[Что нового](CHANGELOG.md) · [vRouting для macOS](README.md) · [Поддержать проект](README.md#поддержать-проект)
