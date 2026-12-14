@@ -1,5 +1,7 @@
 # vRouting
 
+[![GitHub Stars](https://img.shields.io/github/stars/packetboss812/vletun?style=social)](https://github.com/packetboss812/vletun/stargazers)
+
 ![Реальный интерфейс vRouting: граф маршрутизации Telegram, Firefox, Discord и ChatGPT](vletun-full.jpg)
 
 **Простой VLESS-клиент для macOS с маршрутизацией по приложениям и сайтам.** Подключается к твоему VPS с Xray или к платной VPN-подписке с поддержкой VLESS. Через туннель идёт только то, что ты выбрал.
@@ -34,7 +36,7 @@
 
 ## Поддержать проект
 
-⭐ **[Поверить в автора и поставить звезду](https://github.com/packetboss812/vletun)**. Звёзды помогут понять, стоит ли оплачивать Apple Developer Program и готовить выпуск для Mac App Store.
+⭐ **Поверить в автора и поставить звезду.** Нажми **Star** вверху репозитория. Звёзды помогут понять, стоит ли оплачивать Apple Developer Program и готовить выпуск для Mac App Store.
 
 ☕ **Сильно поверить в автора (скинуть на кофе)**
 
