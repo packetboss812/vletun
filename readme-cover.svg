@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" role="img" aria-labelledby="title desc">
-<title id="title">VleTun</title><desc id="desc">VLESS для macOS. Через туннель только то, что выберешь.</desc>
+<title id="title">VleTun</title><desc id="desc">VLESS для macOS. Приложения и сайты через VLESS.</desc>
 <defs>
 <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#09262B"/><stop offset="1" stop-color="#0D3C43"/></linearGradient>
-<linearGradient id="glass" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#C0FFF7" stop-opacity=".22"/><stop offset="1" stop-color="#2CD9C4" stop-opacity=".05"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#C0FFF7" stop-opacity=".31"/><stop offset="1" stop-color="#2CD9C4" stop-opacity=".11"/></linearGradient>
 </defs>
 <rect x="1" y="1" width="958" height="288" rx="32" fill="url(#base)" stroke="#3E8F89"/>
-<ellipse cx="743" cy="144" rx="168" ry="110" fill="#36DECA" fill-opacity=".09"/>
-<rect x="34" y="31" width="892" height="228" rx="26" fill="url(#glass)" stroke="#A4F9EC" stroke-opacity=".35"/>
+<ellipse cx="743" cy="144" rx="168" ry="110" fill="#36DECA" fill-opacity=".17"/>
+<rect x="34" y="31" width="892" height="228" rx="26" fill="url(#glass)" stroke="#A4F9EC" stroke-opacity=".50"/>
 <text x="76" y="85" fill="#94EADD" font-family="system-ui,sans-serif" font-size="18" font-weight="600">VLESS  /  macOS  /  APPLE SILICON</text>
 <text x="72" y="164" fill="#EEFFFC" font-family="system-ui,sans-serif" font-size="68" font-weight="720">VleTun</text>
 <text x="76" y="213" fill="#B1EAE4" font-family="system-ui,sans-serif" font-size="23">Через туннель только то, что выберешь.</text>
