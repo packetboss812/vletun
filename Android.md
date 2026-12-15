@@ -19,3 +19,7 @@
 Слева — правила приложений, справа — активный сервер и трафик.
 
 [Что нового](CHANGELOG.md) · [vRouting для macOS](README.md) · [Поддержать проект](README.md#поддержать-проект)
+
+## Скачать vRouting
+
+Стабильные релизы: [macOS (DMG)](https://github.com/packetboss812/vrouting/releases/tag/macos-v1.0.4) · [Android (APK)](https://github.com/packetboss812/vrouting/releases/tag/android-vc29)
