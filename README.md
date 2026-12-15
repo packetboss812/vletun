@@ -6,6 +6,8 @@
 
 **VLESS-клиент для macOS.** Подключайся к своему VPS с Xray или к VPN-подписке с поддержкой VLESS. На графе видно, какие приложения идут через VPN.
 
+**[Скачать vRouting 1.0.1 для macOS](https://github.com/packetboss812/vrouting/releases/download/macos-v1.0.1/vRouting-macOS-1.0.1-arm64.dmg)** · Apple Silicon · [Заметки к релизу](https://github.com/packetboss812/vrouting/releases/tag/macos-v1.0.1)
+
 [Android и скачивание APK](Android.md) · [Что нового](CHANGELOG.md)
 
 ## Один сайт через VPN, а не весь браузер
