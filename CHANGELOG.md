@@ -1,5 +1,10 @@
 # Что нового в vRouting
 
+## [macOS 1.0.4](https://github.com/packetboss812/vrouting/releases/tag/macos-v1.0.4)
+
+- Личные серверы теперь выше подписок; новые личные серверы идут первыми.
+- Кнопки обновлений и настроек совпадают по размеру и оформлению.
+
 ## [macOS 1.0.2](https://github.com/packetboss812/vrouting/releases/tag/macos-v1.0.2)
 
 - Окно установки: перетащите vRouting в «Программы».
