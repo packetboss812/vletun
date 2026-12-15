@@ -27,4 +27,4 @@
 
 ## Скачать vRouting
 
-Стабильные релизы: [macOS (DMG)](https://github.com/packetboss812/vrouting/releases/tag/macos-v1.0.4) · [Android (APK)](https://github.com/packetboss812/vrouting/releases/tag/android-vc29)
+Стабильные релизы: [macOS (DMG)](https://github.com/packetboss812/vrouting/releases/tag/macos-v1.0.4) · [Android (APK)](https://github.com/packetboss812/vrouting/releases/tag/android-sidecar-stable-vc38)
