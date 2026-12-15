@@ -1,5 +1,11 @@
 # Что нового в vRouting
 
+## [macOS 1.0.1](https://github.com/packetboss812/vrouting/releases/tag/macos-v1.0.1)
+
+- Первый стабильный выпуск для Apple Silicon. Xray ведёт VLESS/REALITY и TLS; sing-box отвечает за системный туннель и правила.
+- Маршрутизация приложений и сайтов. Поддерживаются личные VPS и совместимые подписки VLESS.
+- Проверка новых DMG на GitHub и обновление из файла. Имя приложения — vRouting.
+
 ## [Android v1.0](https://github.com/packetboss812/vrouting/releases/tag/android-vc29)
 
 - Xray с поддержкой VLESS + REALITY и VLESS + TLS.
