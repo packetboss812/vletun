@@ -1,5 +1,11 @@
 # Что нового в vRouting
 
+## [macOS 1.0.2](https://github.com/packetboss812/vrouting/releases/tag/macos-v1.0.2)
+
+- Окно установки: перетащите vRouting в «Программы».
+- Автоматическая проверка выбранного канала при открытии. «Стабильный» включён по умолчанию, «Бета» по желанию.
+- Скачивание и установка только после подтверждения. Обновление из локального DMG осталось.
+
 ## [macOS 1.0.1](https://github.com/packetboss812/vrouting/releases/tag/macos-v1.0.1)
 
 - Первый стабильный выпуск для Apple Silicon. Xray ведёт VLESS/REALITY и TLS; sing-box отвечает за системный туннель и правила.
