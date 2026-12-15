@@ -1,6 +1,9 @@
-# Сторонние компоненты vRouting Xray для macOS 1.0.0
+# Сторонние компоненты vRouting для macOS
 
-Это уведомление относится к DMG для Apple Silicon с SHA-256 `f4457e87104d732910601e7aa9721547bb84bfc65c66cab544529fb6561405f7`.
+Это уведомление относится к следующим DMG для Apple Silicon:
+
+- vRouting 1.0.1 — SHA-256 `e81c9d67810dd8be536633ec8cfef164877db74c08a012baba482e42774ce32d`.
+- vRouting Xray 1.0.0 — SHA-256 `f4457e87104d732910601e7aa9721547bb84bfc65c66cab544529fb6561405f7`.
 
 ## sing-box 1.14.0
 
