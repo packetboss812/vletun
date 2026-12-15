@@ -2,7 +2,9 @@
 
 **VLESS-клиент для Android.** Подключайся к своему VPS с Xray или к VPN-подписке с поддержкой VLESS.
 
-**[Скачать v1.0 для Android](https://github.com/packetboss812/vrouting/releases/download/android-vc29/vRouting-Android-vc29-arm64.apk)** · Android 10+, ARM64 · [Заметки к релизу](https://github.com/packetboss812/vrouting/releases/tag/android-vc29)
+**[Скачать v1.0 для Android](https://github.com/packetboss812/vrouting/releases/download/android-sidecar-stable-vc38/vRouting-Android-vc38-arm64.apk)** · Android 10+, ARM64 · [Заметки к релизу](https://github.com/packetboss812/vrouting/releases/tag/android-sidecar-stable-vc38)
+
+Если у тебя установлена бета 1.0.6, выбери канал «Стабильный» в настройках обновлений. Если у тебя самый первый Android 1.0, новый APK ставится рядом и не переносит настройки старого приложения автоматически.
 
 ## Что внутри
 
@@ -22,4 +24,4 @@
 
 ## Скачать vRouting
 
-Стабильные релизы: [macOS (DMG)](https://github.com/packetboss812/vrouting/releases/tag/macos-v1.0.4) · [Android (APK)](https://github.com/packetboss812/vrouting/releases/tag/android-vc29)
+Стабильные релизы: [macOS (DMG)](https://github.com/packetboss812/vrouting/releases/tag/macos-v1.0.4) · [Android (APK)](https://github.com/packetboss812/vrouting/releases/tag/android-sidecar-stable-vc38)
