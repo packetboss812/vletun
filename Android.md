@@ -14,8 +14,8 @@
 ## Как это выглядит
 
 <p align="center">
-  <img src="assets/android-routing.jpg" width="340" alt="Граф Android: бирюзовые линии через VPN, жёлтый пунктир напрямую">
   <img src="assets/android-servers.jpg" width="340" alt="Экран серверов Android: VPN OK, задержка и график трафика">
+  <img src="assets/android-routing.jpg" width="340" alt="Граф Android: бирюзовые линии через VPN, жёлтый пунктир напрямую">
 </p>
 
 Слева — правила приложений, справа — активный сервер и трафик.
