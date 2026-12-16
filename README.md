@@ -25,6 +25,8 @@
 
 Перед переводом проверь валюту и сеть.
 
-## Скачать vRouting
+## Скачать vRouting для Mac
 
-Стабильные релизы: [macOS (DMG)](https://github.com/packetboss812/vrouting/releases/tag/macos-v1.0.4) · [Android (APK)](https://github.com/packetboss812/vrouting/releases/tag/android-sidecar-stable-vc38)
+**[Скачать vRouting 1.0.4 для macOS (DMG)](https://github.com/packetboss812/vrouting/releases/download/macos-v1.0.4/vRouting-macOS-1.0.4-arm64.dmg)** · Apple Silicon
+
+Ищешь версию для телефона? [Страница vRouting для Android](Android.md).
